@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Laporan Kondisi Lapangan",
+    "slug": "laporan-kondisi-lapangan",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    }
+  }
+}
