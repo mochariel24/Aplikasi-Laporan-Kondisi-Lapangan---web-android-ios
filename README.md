@@ -2,6 +2,7 @@
 
 Aplikasi React Native dengan Expo dan TypeScript untuk mencatat kondisi lokasi secara offline. Data laporan disimpan di SQLite lokal perangkat.
 
+# IMAGE , FITUR , CARA MENJALANKAN 
 # IMAGE 
 
 <img width="739" height="1600" alt="WhatsApp Image 2026-12-10 at 02 20 26" src="https://github.com/user-attachments/assets/e4c22a9f-0b1d-4c02-b10a-995b4f1361a9" />
